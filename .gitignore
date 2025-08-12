@@ -1,0 +1,24 @@
+# Environnements virtuels
+venv/
+.env
+
+# Fichiers de données
+data/
+outputs_2/
+
+# Fichiers générés
+__pycache__/
+*.pyc
+*.pth
+*.png
+*.jpg
+*.csv
+*.txt
+
+# Checkpoints et résultats
+checkpoints/
+results/
+evaluation_results/
+
+# Configurations sensibles
+config.yaml
